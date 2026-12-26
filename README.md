@@ -1,4 +1,4 @@
-# Vellum
+# Vellum (Vibecoded Hackathon Project - Won 2nd Price)
 
 **A finance controller agent for startups, built in a 5-hour hackathon.**
 
